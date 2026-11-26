@@ -1,13 +1,13 @@
 {
- "asOf": "19.11.2026",
+ "asOf": "26.11.2026",
  "_hinweis": "Rückkehrprognosen aus öffentlichen Quellen, Schlüssel = Comunio-Spieler-ID.",
  "players": {
   "33236": {
    "name": "Musiala",
-   "return": "ca. 30.11.2026",
-   "note": "Musiala hat seit Ende September einen Muskelfaserriss im rechten Oberschenkel. Laut Sky.de vom 18.11.2026 steht das Comeback kurz bevor, voraussichtlich Ende November.",
-   "source": "Sky.de / 18.11.2026",
-   "url": "https://sport.sky.de/fussball/artikel/dreesen-kuendigt-musiala-comeback-an-reagiert-auf-hoeness-aussagen/13613737/34943"
+   "return": "ca. 20.11.2026",
+   "note": "Musiala soll laut Sport1 am Freitag, dem 20.11.2026, wieder im Kader stehen, nachdem er seit Ende September wegen eines Muskelfaserrisses im rechten Oberschenkel ausfiel.",
+   "source": "Yahoo Sports / 16.11.2026",
+   "url": "https://sports.yahoo.com/articles/jamal-musiala-set-bayern-munich-094300330.html"
   },
   "34285": {
    "name": "Ben Seghir",
@@ -67,17 +67,17 @@
   },
   "34233": {
    "name": "Capaldo",
-   "return": "unbekannt",
-   "note": "Capaldo fehlt seit drei Pflichtspielen wegen Muskelproblemen, zuletzt am 03.11.2026 gemeldet. Derzeit weiterhin verletzt.",
-   "source": "HSV.de (03.11.2026)",
-   "url": "https://www.hsv.de/news/von-der-englischen-in-die-kurze-woche"
+   "return": "ca. 01.11.",
+   "note": "Capaldo fehlt weiterhin wegen muskulärer Probleme, gemeldet am 26.10.2026; eine Rückkehr am kommenden Sonntag (ca. 01.11.) wird als möglich genannt.",
+   "source": "Mopo.de (26 Oct 2026)",
+   "url": "https://www.mopo.de/sport/hsv/schon-drei-sichere-hsv-ausfaelle-gegen-frankfurt-besonders-vieira-macht-sorgen/5052926"
   },
   "34215": {
    "name": "Darvich",
    "return": "unbekannt",
-   "note": "Muskelverletzung, seit Ende Oktober 2026, aktuell nicht einsatzfähig.",
-   "source": "HYLO.sport (29.10.2026)",
-   "url": "https://hylo.sport/news/category/fussball"
+   "note": "Verletzung, seit mindestens 19.10.2026, aktuell nicht einsatzfähig und nicht in Aufstellungsvorhersagen.",
+   "source": "Eurosport (07.11.2026)",
+   "url": "https://www.eurosport.de/wetten/prognosen/borussia-dortmund-vs-sv-elversberg-prognose-tipps-und-quoten-bundesliga-07-11-26"
   },
   "34311": {
    "name": "Culbreath",
@@ -88,14 +88,14 @@
   },
   "34427": {
    "name": "Onyeka",
-   "return": "ca. 17.11.",
-   "note": "Onyeka fehlt seit Anfang Oktober wegen einer Bänderverletzung im Fuß. Laut Wagner könnte die Zwangspause bis zu vier Wochen dauern, sodass eine Rückkehr um den 17.11. erwartet wird.",
-   "source": "ligainsider.de (19 Oct 2026)",
-   "url": "https://www.ligainsider.de/francis-onyeka_36948/elversberg-droht-erneuter-onyeka-ausfall-419387"
+   "return": "ca. 01.12.",
+   "note": "Onyeka erholte sich nach einer Sprunggelenksverletzung im Oktober; laut Trainer Vincent Wagner könnte er bereits kurz nach dem 24.10. wieder in den Kader zurückkehren.",
+   "source": "BILD.de (24 Oct 2026)",
+   "url": "https://www.bild.de/sport/fussball/bundesliga-2-stars-der-bayern-fehlen-neuer-und-kimmich-fraglich-6adb22c9400ffbb8e251b3c8"
   },
   "34395": {
    "name": "Gyamerah",
-   "return": "unbekannt",
+   "return": "ca. 08.11.",
    "note": "Muskelfaserriss im Oberschenkel seit 25.10.2026, voraussichtlich bis zur Länderspielpause aus.",
    "source": "ligainsider.de 25 Oct 2026",
    "url": "https://www.ligainsider.de/jan-gyamerah_5825/gyamerah-droht-ausfall-bis-zur-laenderspielpause-419708"
@@ -103,9 +103,9 @@
   "34438": {
    "name": "Brackelmann",
    "return": "ca. 01.12.",
-   "note": "Calvin Brackelmann ist nach seiner Gehirnerschütterung wieder im Mannschaftstraining und soll in den nächsten Spielen wieder einsatzbereit sein.",
-   "source": "Augsburg Journal, 13 Nov 2026",
-   "url": "https://www.augsburg-journal.de/sport/fca/fca-defensive-rueckkehr-von-brackelmann-und-ausfall-von-matsima-praegen-vorbereitung-115687065"
+   "note": "Brackelmann befindet sich in der abschließenden Phase des Rückkehrprotokolls nach einer Gehirnerschütterung; er nimmt an einzelnen Trainingseinheiten teil, ist aber noch nicht für Wettkämpfe freigegeben.",
+   "source": "MS Aktuell, 15 Nov 2026",
+   "url": "https://ms-aktuell.de/welt/matsima-verletzung-augsburg-15-11-2026"
   },
   "34486": {
    "name": "Nadir",
@@ -145,44 +145,44 @@
   "34503": {
    "name": "Konstantelias",
    "return": "",
-   "note": "Kreuzbandriss im linken Knie seit dem 1. August 2026; voraussichtlich mehrere Monate aus, keine Rückkehr in Sicht.",
-   "source": "sportschau.de 30.08.2026",
-   "url": "https://www.sportschau.de/regional/wdr/wdr-borussia-dortmund-giannis-konstantelias-erleidet-kreuzbandriss-100.html"
+   "note": "Nach dem Kreuzbandriss im August zeigt Konstantelias Fortschritte; BVB hofft auf ein frühes Comeback, ein konkretes Rückkehrdatum wurde nicht genannt.",
+   "source": "bvbwld.de 18.11.2026",
+   "url": "https://bvbwld.de/2026/11/18/blitz-comeback-moeglich-bvb-hofft-auf-fruehzeitige-konstantelias-rueckkehr"
   },
   "32654": {
    "name": "Nicolas",
-   "return": "ca. 10.10.",
-   "note": "Muskelbündelriss seit Anfang September, voraussichtliche Rückkehr Anfang Oktober.",
-   "source": "LigaInsider, 26 Sep 2026",
-   "url": "https://www.ligainsider.de/ligainsider_1381/ligainsider-visite-im-lazarett-der-bundesliga-klubs-414463"
+   "return": "tbd",
+   "note": "Muskelverletzung seit Anfang September, weiterhin ausfällig, kein neuer Rückkehrtermin bekannt.",
+   "source": "BILD, 06 Nov 2026",
+   "url": "https://www.bild.de/sport/fussball/bundesliga-star-ausfall-beim-bvb-alle-infos-und-aufstellungen-zum-9-spieltag-6aed8ce947b5fce02f879c94"
   },
   "33640": {
    "name": "Stage",
-   "return": "ca. 01.01.2027",
-   "note": "Sehnenabriss an der Oberschenkelsehne, seit Anfang September in Rehabilitation im Ausland. Prognose: Rückkehr erst im neuen Jahr.",
+   "return": "ca. 2027",
+   "note": "Sehnenabriss an der Oberschenkelsehne, seit dem Abschlusstraining vor dem 1. Spieltag im September in Rehabilitation in Dänemark. Rückkehr erst im Jahr 2027 erwartet.",
    "source": "Deichstube – 27 Sep 2026",
    "url": "https://www.deichstube.de/news/werder-bremen-jens-stage-comeback-bundesliga-rueckkehr-verletzung-prognose-reha-daenemark-ausfall-94511923.html"
   },
   "33935": {
    "name": "Remberg",
    "return": "ca. 20.04.2027",
-   "note": "Kreuzbandriss im rechten Knie seit dem 19.10.2026, voraussichtliche Genesungsdauer mehrere Monate, Rückkehr erst voraussichtlich im Frühjahr 2027.",
-   "source": "Fussballdaten, 20.10.2026",
-   "url": "https://www.fussballdaten.de/news/hsv-trifft-ueberraschende-entscheidung-remberg-ausfall"
+   "note": "Remberg hat sich am 19.10.2026 ein Riss des vorderen Kreuzbandes im rechten Knie zugezogen; die Diagnose wurde am 11.10.2026 bestätigt. Die Genesung dauert mehrere Monate, Rückkehr voraussichtlich im April 2027.",
+   "source": "Onefootball, 11 Oct 2026",
+   "url": "https://onefootball.com/en/news/bitter-news-confirmed-hsv-announce-remberg-diagnosis-43594017"
   },
   "34515": {
    "name": "Guiu",
    "return": "unbekannt",
-   "note": "Schwere Verletzung, seit etwa zwei Monaten (seit Mitte September 2026) im Training, Marc Guiu fehlt weiterhin im Kader.",
-   "source": "kicker, 15 Nov 2026",
-   "url": "https://www.kicker.ch/neues-profil-im-rb-angriff-guiu-und-der-zweite-start-1271582/artikel"
+   "note": "Muskelbündelriss im linken hinteren Oberschenkel mit Sehnenbeteiligung seit Mitte September 2026; Zustand hat sich verbessert, aber Rückkehr vor der Winterpause ist noch offen.",
+   "source": "ligainsider, 19 Nov 2026",
+   "url": "https://www.ligainsider.de/marc-guiu_36753/demichelis-laesst-guiu-comeback-vor-winterpause-offen-420893"
   },
   "33214": {
    "name": "Ngankam",
    "return": "",
-   "note": "Muskelverletzung im Oberschenkel, trat am 11. Nov. im Spiel gegen Wolfsburg auf, derzeit in der Rehabilitation, noch nicht einsatzbereit.",
-   "source": "Echo-online 11. Nov. 2026",
-   "url": "https://www.echo-online.de/sport/fussball/fussball-bundesliga/vergessener-eintracht-profi-leidensweg-von-jessic-ngankam-6798239"
+   "note": "Muskelverletzung im Oberschenkel seit dem 11. Nov. 2026, aktuell im Aufbautraining und noch nicht einsatzbereit.",
+   "source": "Bundesliga.com 23. Oct 2026",
+   "url": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-7-spieltag-ausfalle-verletzungen-sperren-39669"
   },
   "33857": {
    "name": "Conté",
@@ -194,21 +194,70 @@
   "34042": {
    "name": "Gebel",
    "return": "",
-   "note": "Reha nach Kreuzbandriss im rechten Knie",
-   "source": "",
-   "url": ""
+   "note": "Knieverletzung, seit etwa 2025, er musste ein Jahr pausieren und ist noch nicht wieder einsatzbereit.",
+   "source": "RB-Leipzig-Blog | 24 Nov 2026",
+   "url": "https://www.tag24.de/sport/fussball/verein/rb-leipzig/rb-leipzig-blog-nachwuchs-enttaeuscht-in-der-youth-league-3409194-amp"
   },
   "34051": {
    "name": "Gendrey",
    "return": "",
    "note": "Wadenbeinbruch seit 28.10.2026, langfristig ausfallend, kein genauer Rückkehrtermin.",
-   "source": "ms-aktuell.de 01.11.2026",
-   "url": "https://ms-aktuell.de/welt/hoffenheim-verletzte-01-11-2026"
+   "source": "schalketotal.de 06.11.2026",
+   "url": "https://schalketotal.de/2026/11/06/bis-zu-zehn-ausfaelle-schalke-trifft-auf-angeschlagenes-hoffenheim"
   },
   "33869": {
    "name": "Baum",
    "return": "",
    "note": "am 10. Spieltag gesperrt",
+   "source": "",
+   "url": ""
+  },
+  "32696": {
+   "name": "Gnabry",
+   "return": "",
+   "note": "Muskelverletzung im hinteren linken Oberschenkel seit dem 01.11.2026",
+   "source": "ramasuri.de, 01.11.2026",
+   "url": "https://www.ramasuri.de/verletzt-im-topspiel-bayern-vorerst-ohne-saibari-und-gnabry-407787"
+  },
+  "33718": {
+   "name": "Diehl",
+   "return": "",
+   "note": "Spielpraxis U21",
+   "source": "",
+   "url": ""
+  },
+  "34290": {
+   "name": "Sambi Lokonga",
+   "return": "",
+   "note": "Faszienverletzung an der rechten Wade seit 16.11.2026, voraussichtlich bis zum Nordderby am 5.12.2026 ausfallend.",
+   "source": "Sky Sport, 16.11.2026",
+   "url": "https://sport.sky.de/fussball/artikel/der-hsv-muss-vor-dem-nordderby-gegen-werder-bremen-auf-albert-sambi-lokonga-verzichten/13612954/34942"
+  },
+  "34364": {
+   "name": "Kaba",
+   "return": "",
+   "note": "Reha nach Schulterblessur",
+   "source": "",
+   "url": ""
+  },
+  "33837": {
+   "name": "Lukeba",
+   "return": "",
+   "note": "Knieprellung, seit dem 23.11.2026 aus, noch nicht spielbereit.",
+   "source": "FAZ 24.11.2026",
+   "url": "https://www.faz.net/aktuell/sport/fussball/champions-league/rb-leipzig-gewinnt-3-1-gegen-rc-lens-in-champions-league-201305463.html"
+  },
+  "34014": {
+   "name": "Olise",
+   "return": "",
+   "note": "Fußprellung seit dem Spiel gegen Köln, unklar wann er zurückkommt.",
+   "source": "Abendzeitung München, 25.11.2026",
+   "url": "https://www.abendzeitung-muenchen.de/sport/fcbayern/fc-bayern-sorgen-um-olise-faellt-der-offensiv-star-nun-doch-laenger-aus-art-1175584"
+  },
+  "34236": {
+   "name": "Massengo",
+   "return": "",
+   "note": "Reha nach muskulären Problemen",
    "source": "",
    "url": ""
   }

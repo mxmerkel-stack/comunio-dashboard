@@ -1,5 +1,5 @@
 {
- "asOf": "19.11.2026",
+ "asOf": "26.11.2026",
  "_hinweis": "pWinter/pSummer = geschätzte Wahrscheinlichkeit eines Vereinswechsels im Winter 2027 bzw. Sommer 2027 (eigene Einschätzung aus den Quellen). Schlüssel = Comunio-Spieler-ID.",
  "players": {
   "32654": {
@@ -59,14 +59,14 @@
   },
   "34014": {
    "name": "Olise",
-   "target": "Real Madrid / Liverpool",
-   "probability": 0.06,
-   "note": "13.10.2026: Joyn berichtet, dass Olise im Zusammenhang mit Diskussionen um Lennart Karl erneut als möglicher Abgang genannt wird, jedoch ohne konkreten Zielverein. 19.09.2026: fussball-news.de spekuliert über ein mögliches Gespräch mit Liverpool, bleibt jedoch unbestätigt.",
-   "source": "Joyn 13.10.2026; fussball-news.de 19.09.2026",
-   "url": "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-wegen-michael-olise-ploetzlich-gibt-es-bei-lennart-karl-geruechte-um-einen-transfer-197992",
+   "target": "Real Madrid",
+   "probability": 0.12,
+   "note": "24.11.2026: fussballdaten.de berichtet, dass Real Madrid im Sommer erneut versucht, Michael Olise zu verpflichten. 04.10.2026: sport.de erwähnt ein überraschendes Gerücht über einen Abgang Olises ohne konkreten Zielverein. 18.11.2026: sky.de zitiert Hainer, der erklärt, dass Bayern selbst bei hohen Angeboten Olise nicht verkaufen will.",
+   "source": "fussballdaten.de 24.11.2026; sport.de 04.10.2026; sky.de 18.11.2026; Transfermarkt 02.10.2026",
+   "url": "https://www.fussballdaten.de/news/real-madrid-trifft-transfer-entscheidung-bayern-star-michal-olise",
    "status": "Gerücht",
-   "pWinter": 0.04,
-   "pSummer": 0.06
+   "pWinter": 0.05,
+   "pSummer": 0.12
   },
   "34034": {
    "name": "Prass",
@@ -114,14 +114,14 @@
   },
   "34438": {
    "name": "Brackelmann",
-   "target": null,
-   "probability": 0.08,
-   "note": "Neuzugang des FCA. Keine aktuellen Wechselgerüchte gefunden (kicker, transfermarkt.de, Bild, ligainsider, Vereinsseite).",
-   "source": "eigene Recherche",
-   "url": null,
-   "status": "Keine Meldung",
+   "target": "FC Augsburg",
+   "probability": 0.05,
+   "note": "Am 07.10.2026 berichtete Bild, dass ein Gerücht über einen Wechsel von Calvin Brackelmann vom SC Paderborn zum FC Augsburg kursiere. Das Gerücht wurde im Zusammenhang mit nicht zustande gekommenen Sommertransfers genannt, sodass die Wahrscheinlichkeit eines Wechsels als gering eingeschätzt wird.",
+   "source": "Bild (07.10.2026)",
+   "url": "https://www.bild.de/sport/fussball/fc-schalke-04-neun-transfers-die-diesen-sommer-nicht-klappten-6aba6dabb37e570c7536e256",
+   "status": "Altes Gerücht",
    "pWinter": 0.02,
-   "pSummer": 0.08
+   "pSummer": 0.05
   },
   "34454": {
    "name": "Gruber",
