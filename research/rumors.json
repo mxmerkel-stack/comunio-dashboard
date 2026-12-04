@@ -1,17 +1,17 @@
 {
- "asOf": "26.11.2026",
+ "asOf": "04.12.2026",
  "_hinweis": "pWinter/pSummer = geschätzte Wahrscheinlichkeit eines Vereinswechsels im Winter 2027 bzw. Sommer 2027 (eigene Einschätzung aus den Quellen). Schlüssel = Comunio-Spieler-ID.",
  "players": {
   "32654": {
    "name": "Nicolas",
    "target": null,
-   "probability": 0.15,
-   "note": "Ausstiegsklausel (10–15 Mio. €) galt nur im Sommer 2026, Aston Villa soll Interesse gezeigt haben. Seitdem keine heißen Spuren.",
-   "source": "ligainsider (16.06.)",
-   "url": "https://ligainsider.de/moritz-nicolas_6295/gladbach-keeper-nicolas-und-die-ausstiegsklausel-414268/",
+   "probability": 0.2,
+   "note": "26.11.2026: fussballdaten.de berichtet, dass Moritz Nicolas möglicherweise Borussia Mönchengladbach im Januar verlassen will, jedoch ohne konkreten Zielverein. Die Meldung nennt nur eine Bedingung für einen Abgang.",
+   "source": "fussballdaten (26.11.2026)",
+   "url": "https://www.fussballdaten.de/news/nicolas-koennte-borussia-moenchengladbach-verlassen-stellt-bedingung",
    "status": "Gerücht",
-   "pWinter": 0.04,
-   "pSummer": 0.15
+   "pWinter": 0.2,
+   "pSummer": 0.1
   },
   "33236": {
    "name": "Musiala",
