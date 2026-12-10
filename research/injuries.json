@@ -1,13 +1,13 @@
 {
- "asOf": "04.12.2026",
+ "asOf": "10.12.2026",
  "_hinweis": "Rückkehrprognosen aus öffentlichen Quellen, Schlüssel = Comunio-Spieler-ID.",
  "players": {
   "33236": {
    "name": "Musiala",
-   "return": "ca. 20.11.2026",
-   "note": "Musiala kehrte am 20.11.2026 nach einem Muskelfaserriss im rechten Oberschenkel zurück, meldete jedoch nach dem Spiel erneut Beschwerden und erhöhte Entzündungswerte im rechten Oberschenkel, sodass er erneut ausfällt.",
-   "source": "Football Écologie France / 03.12.2026",
-   "url": "https://www.football-ecology.org/de/football-news/bundesliga/bayern-verletzungsmisere-kane-neuer-musiala-fehlen"
+   "return": "unbekannt",
+   "note": "Musiala leidet seit August 2026 an wiederholten Ohnmachtsanfällen und einer chronischen neurologischen Störung; nach dem dritten Zusammenbruch am 22.11.2026 ist er weiterhin aus dem Kader.",
+   "source": "Telecom Asia Sport / 25.11.2026",
+   "url": "https://www.telecomasia.net/news/football/bayern-munich-statement-jamal-musiala-health/"
   },
   "34285": {
    "name": "Ben Seghir",
@@ -54,8 +54,8 @@
   "34187": {
    "name": "Diks",
    "return": "offen",
-   "note": "Verletzung, fällt seit dem 22.10.2026 aus, kein Rückkehrtermin bekannt.",
-   "source": "fussballdaten.de (22.10.2026)",
+   "note": "Privater Grund, fällt seit dem 23.10.2026 aus, kein Rückkehrtermin bekannt.",
+   "source": "fussballdaten.de (23.10.2026)",
    "url": "https://www.fussballdaten.de/news/kevin-diks-faellt-aus-naechster-rueckschlag-borussia-moenchengladbach"
   },
   "33603": {
@@ -82,9 +82,9 @@
   "34311": {
    "name": "Culbreath",
    "return": "unbekannt",
-   "note": "Fußverletzung, fehlt am 5. Spieltag, Stand: aktuell noch nicht spielbereit.",
-   "source": "bundesliga.com (09.10.2026)",
-   "url": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-5-spieltag-ausfalle-verletzungen-sperren-39435"
+   "note": "Fußverletzung, seit dem Saisonstart; noch kein Rückkehrtermin bekannt.",
+   "source": "kicker (27.11.2026)",
+   "url": "https://www.kicker.ch/es-ist-kompliziert-ben-seghirs-chancen-in-leverkusen-schwinden-1275684/artikel"
   },
   "34427": {
    "name": "Onyeka",
@@ -124,9 +124,9 @@
   "33219": {
    "name": "Batista Meier",
    "return": "",
-   "note": "Innenbandverletzung, fällt weiterhin aus.",
-   "source": "BILD.de 24.10.2026",
-   "url": "https://www.bild.de/sport/fussball/bundesliga-2-stars-der-bayern-fehlen-neuer-und-kimmich-fraglich-6adb22c9400ffbb8e251b3c8"
+   "note": "Bänderverletzung am Sprunggelenk, seit dem Training vor dem 2:2-Unentschieden gegen Werder Bremen, fällt weiterhin aus.",
+   "source": "absolutfussball.com 22.10.2026",
+   "url": "https://www.absolutfussball.com/deutschland/sc-paderborn/paderborn-weiter-ohne-batista-meier-awortwie-grant-naehert-sich-comeback-94553641.html"
   },
   "33858": {
    "name": "Deman",
@@ -215,9 +215,9 @@
   "32696": {
    "name": "Gnabry",
    "return": "",
-   "note": "Muskelverletzung im hinteren linken Oberschenkel seit Ende Oktober; seit dem 27. November wieder am Mannschaftstraining, jedoch noch nicht im Kader für das Pokalspiel am 1. Dezember.",
-   "source": "football-ecology.org, 03.12.2026",
-   "url": "https://www.football-ecology.org/de/football-news/bundesliga/bayern-verletzungsmisere-kane-neuer-musiala-fehlen"
+   "note": "Linksseitige Oberschenkel-Hamstringzerrung seit 31. Oktober, noch nicht spielbereit.",
+   "source": "Houston Chronicle, 01.11.2026",
+   "url": "https://www.houstonchronicle.com/sports/article/saibari-has-surgery-for-an-ankle-ligament-tear-22504948.php"
   },
   "33718": {
    "name": "Diehl",
@@ -229,9 +229,9 @@
   "34290": {
    "name": "Sambi Lokonga",
    "return": "",
-   "note": "Verletzung seit 16.11.2026, aktuelle Ausfall, genaue Art nicht angegeben.",
-   "source": "NinetyMinutesPlus, 16.11.2026",
-   "url": "https://www.ninetyminutesplus.com/de/nachrichten/s_c46c10b166c6ed6b"
+   "note": "Verletzung seit 16.11.2026, aktueller Ausfall, genaue Art nicht angegeben.",
+   "source": "NDR, 18.11.2026",
+   "url": "https://www.ndr.de/sport/fussball/Bundesliga-HSV-Verletzung-Albert-Sambi-Lokonga-Werder-Bremen,hsv-2404.html"
   },
   "34364": {
    "name": "Kaba",
@@ -287,7 +287,28 @@
    "return": "",
    "note": "Kleiner Muskelfaserriss im Adduktorenbereich seit 15.11.2026, voraussichtlich noch im Reha‑Prozess.",
    "source": "kicker, 15.11.2026",
-   "url": "https://www.kicker.ch/matsima-ausfall-droht-mit-dem-personal-ging-die-augsburger-stabilitaet-floeten-1271713/artikel"
+   "url": "https://www.kicker.de/matsima-ausfall-droht-mit-dem-personal-ging-die-augsburger-stabilitaet-floeten-1271713/artikel"
+  },
+  "32509": {
+   "name": "Mittelstädt",
+   "return": "",
+   "note": "Lauftraining nach muskulären Problemen",
+   "source": "",
+   "url": ""
+  },
+  "34148": {
+   "name": "Muheim",
+   "return": "",
+   "note": "Lauftraining nach Verletzung an der rechten Wade",
+   "source": "",
+   "url": ""
+  },
+  "34517": {
+   "name": "Ndiaye ",
+   "return": "",
+   "note": "Reha nach Leistenproblemen",
+   "source": "",
+   "url": ""
   }
  }
 }
