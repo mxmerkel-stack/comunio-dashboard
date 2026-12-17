@@ -1,28 +1,39 @@
 {
- "asOf": "10.12.2026",
+ "asOf": "17.12.2026",
  "_hinweis": "pWinter/pSummer = geschätzte Wahrscheinlichkeit eines Vereinswechsels im Winter 2027 bzw. Sommer 2027 (eigene Einschätzung aus den Quellen). Schlüssel = Comunio-Spieler-ID.",
  "players": {
-  "32654": {
-   "name": "Nicolas",
-   "target": null,
-   "probability": 0.2,
-   "note": "26.11.2026: fussballdaten.de berichtet, dass Moritz Nicolas möglicherweise Borussia Mönchengladbach im Januar verlassen will, jedoch ohne konkreten Zielverein. Die Meldung nennt nur eine Bedingung für einen Abgang.",
-   "source": "fussballdaten (26.11.2026)",
-   "url": "https://www.fussballdaten.de/news/nicolas-koennte-borussia-moenchengladbach-verlassen-stellt-bedingung",
-   "status": "Gerücht",
-   "pWinter": 0.2,
-   "pSummer": 0.1
+  "32696": {
+   "name": "Gnabry",
+   "target": "",
+   "probability": 0.0,
+   "pWinter": 0.0,
+   "pSummer": 0.0,
+   "note": "Noch nicht recherchiert.",
+   "source": "",
+   "url": "",
+   "status": "Keine Angabe"
+  },
+  "33085": {
+   "name": "Karazor",
+   "target": "",
+   "probability": 0.4,
+   "pWinter": 0.4,
+   "pSummer": 0.2,
+   "note": "20. Oct. 2026 – laut fussballdaten.de droht Atakan Karazor, Ex‑Kapitän des VfB Stuttgart, im kommenden Wintertransfermarkt zu gehen, da ihm im Verein keine Zukunft mehr geboten wird. Ein möglicher Wechsel im Sommer wird ebenfalls diskutiert, jedoch mit geringerer Wahrscheinlichkeit.",
+   "source": "fussballdaten.de, 20. Oct 2026",
+   "url": "https://www.fussballdaten.de/news/pokalsieger-ohne-zukunft-ex-kapitaen-vfb-stuttgart-darf-gehen",
+   "status": "Gerücht"
   },
   "33236": {
    "name": "Musiala",
    "target": null,
-   "probability": 0.04,
-   "note": "Vertrag bis 2030; derzeit verletzt, keine Wechselgerüchte.",
-   "source": "eigene Recherche",
-   "url": null,
-   "status": "Keine Meldung",
+   "probability": 0.02,
+   "note": "19.11.2026 – Sky Sport berichtet, dass es keinerlei Anzeichen für einen bevorstehenden Wechsel von Jamal Musiala gibt. 20.11.2026 – N‑TV erwähnt, dass Musiala seinen Vertrag bis 2030 verlängert hat und kein konkretes Transfergerücht vorliegt.",
+   "source": "Sky Sport 19.11.2026; N‑TV 20.11.2026",
+   "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-FC-Bayern-Rummenigge-zweifelt-an-Jamal-Musiala-Harry-Kane-faellt-lange-aus-Hoffnung-bei-Michael-Olise-id31560833.html",
+   "status": "Kein Gerücht",
    "pWinter": 0.01,
-   "pSummer": 0.04
+   "pSummer": 0.02
   },
   "33495": {
    "name": "Köbbing",
@@ -35,38 +46,27 @@
    "url": "",
    "status": "Keine Angabe"
   },
-  "33520": {
-   "name": "Itten",
+  "33896": {
+   "name": "Alvero",
    "target": "",
-   "probability": 0.0,
-   "pWinter": 0.0,
+   "probability": 0.1,
+   "pWinter": 0.1,
    "pSummer": 0.0,
-   "note": "Noch nicht recherchiert.",
-   "source": "",
-   "url": "",
-   "status": "Keine Angabe"
-  },
-  "33837": {
-   "name": "Lukeba",
-   "target": "FC Bayern",
-   "probability": 0.25,
-   "note": "06.11.2026 – Lukeba hat einen neuen Berater und signalisiert damit erneut sein Interesse an einem Vereinswechsel. Das Interview deutet darauf hin, dass ein Abgang in Aussicht steht, jedoch ohne konkreten Zielverein.",
-   "source": "ntv Sport / 06.11.2026",
-   "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Castello-Lukeba-wechselt-Berater-Ausstiegsklausel-bei-RB-Leipzig-sinkt-auf-65-Millionen-Euro-id31500441.html",
-   "status": "Gerücht",
-   "pWinter": 0.15,
-   "pSummer": 0.25
+   "note": "15.12.2026 – fehmarn24.de berichtet, dass Alvero bei Werder Bremen kaum Perspektive auf Spielzeit hat und kein konkretes Sommertransfergerücht existiert; ein möglicher Wechsel im Winter wird nicht konkret genannt.",
+   "source": "fehmarn24.de, 15.12.2026",
+   "url": "https://www.fehmarn24.de/sport/fussball/werder-bremen-transfers-geruechte-wechsel-transfer-bundesliga-transfergeruechte-toni-langsteiner-rb-leipzig-zr-94472334.html",
+   "status": "Gerücht"
   },
   "34014": {
    "name": "Olise",
    "target": "Real Madrid",
-   "probability": 0.12,
-   "note": "24.11.2026: fussballdaten.de berichtet, dass Real Madrid im Sommer erneut versucht, Michael Olise zu verpflichten. 04.10.2026: sport.de erwähnt ein überraschendes Gerücht über einen Abgang Olises ohne konkreten Zielverein. 18.11.2026: sky.de zitiert Hainer, der erklärt, dass Bayern selbst bei hohen Angeboten Olise nicht verkaufen will.",
-   "source": "fussballdaten.de 24.11.2026; sport.de 04.10.2026; sky.de 18.11.2026; Transfermarkt 02.10.2026",
-   "url": "https://www.fussballdaten.de/news/real-madrid-trifft-transfer-entscheidung-bayern-star-michal-olise",
+   "probability": 0.15,
+   "note": "12.12.2026 (fussballdaten.de) berichtet, dass Olise einen Wechsel zu Real Madrid anstrebt. 17.12.2026 (sport.de) erwähnt, dass ein Top‑Klub Interesse zeigt, jedoch ohne konkretes Angebot.",
+   "source": "fussballdaten.de 12.12.2026; sport.de 17.12.2026",
+   "url": "https://www.sport.de/news/ne17544549/transfer-ticker-bayern-knall-top-klub-macht-eindruck-auf-michael-olise",
    "status": "Gerücht",
-   "pWinter": 0.05,
-   "pSummer": 0.12
+   "pWinter": 0.07,
+   "pSummer": 0.15
   },
   "34034": {
    "name": "Prass",
@@ -79,16 +79,16 @@
    "url": "",
    "status": "Keine Angabe"
   },
-  "34236": {
-   "name": "Massengo",
-   "target": null,
-   "probability": 0.08,
-   "note": "Keine aktuellen Wechselgerüchte gefunden (kicker, transfermarkt.de, Bild, ligainsider, Vereinsseite).",
-   "source": "eigene Recherche",
-   "url": null,
-   "status": "Keine Meldung",
-   "pWinter": 0.02,
-   "pSummer": 0.08
+  "34148": {
+   "name": "Muheim",
+   "target": "",
+   "probability": 0.0,
+   "pWinter": 0.0,
+   "pSummer": 0.0,
+   "note": "Noch nicht recherchiert.",
+   "source": "",
+   "url": "",
+   "status": "Keine Angabe"
   },
   "34238": {
    "name": "Maksimović",
@@ -100,28 +100,6 @@
    "status": "Gerücht",
    "pWinter": 0.07,
    "pSummer": 0.12
-  },
-  "34294": {
-   "name": "Daghim",
-   "target": "TSG Hoffenheim",
-   "probability": 0.05,
-   "note": "Am 18. Sep 2026 bestätigte 90minuten.at den Transfer von Adam Daghim zum TSG Hoffenheim. Der Wechsel ist bereits abgeschlossen, weitere Gerüchte fehlen.",
-   "source": "90minuten.at – 18 Sep 2026",
-   "url": "https://www.90minuten.at/de/red/magazin/transferliste/bundesliga--alle-fixen-transfers-und-geruechte-im-sommer-2026",
-   "status": "Konkret",
-   "pWinter": 0.05,
-   "pSummer": 0.03
-  },
-  "34438": {
-   "name": "Brackelmann",
-   "target": "FC Augsburg",
-   "probability": 0.05,
-   "note": "Am 07.10.2026 berichtete Bild, dass ein Gerücht über einen Wechsel von Calvin Brackelmann vom SC Paderborn zum FC Augsburg kursiere. Das Gerücht wurde im Zusammenhang mit nicht zustande gekommenen Sommertransfers genannt, sodass die Wahrscheinlichkeit eines Wechsels als gering eingeschätzt wird.",
-   "source": "Bild (07.10.2026)",
-   "url": "https://www.bild.de/sport/fussball/fc-schalke-04-neun-transfers-die-diesen-sommer-nicht-klappten-6aba6dabb37e570c7536e256",
-   "status": "Altes Gerücht",
-   "pWinter": 0.02,
-   "pSummer": 0.05
   },
   "34454": {
    "name": "Gruber",
